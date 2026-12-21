@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosellé | Bags for Every Style – Toko Tas Wanita Online</title>
+  <meta name="description" content="Rosellé menghadirkan koleksi tas wanita modern, elegan, dan fungsional untuk aktivitas harian, kuliah, kantor, hingga momen spesial.">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- Header & navigasi dipasang oleh js/components.js -->
+  <div id="siteHeader" class="layout-slot"></div>
+
+  <main id="mainContent">
+    <!-- ======================================================================
+         HERO
+         ====================================================================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Koleksi Tas Wanita Eksklusif</span>
+          <h1 class="hero-title">Find Your Everyday Charm<em>.</em></h1>
+          <p class="hero-desc">
+            Discover bags that complete your style and accompany every moment. Sentuhan desain feminin, minimalis, dan berkualitas tinggi untuk melengkapi persona cantik Anda setiap hari.
+          </p>
+          <div>
+            <a href="shop.html" class="btn btn-primary" id="heroShopNowBtn">
+              Shop Now
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-wrapper">
+            <img src="images/main-signature.jpg" alt="Rosellé Featured Handbag Collection" loading="eager">
+          </div>
+          <div class="hero-floating-card">
+            <p>Rosellé Signature</p>
+            <h4>Bags for Every Style</h4>
+          </div>
+          <!-- Lencana Promo Starburst Merah (Sudut Kanan Bawah) -->
+          <button type="button" class="hero-promo-badge" id="heroPromoBadge" aria-label="Klaim Diskon 10% dengan kode ROSELLE10" title="Klik untuk salin kode voucher ROSELLE10">
+            <svg class="starburst-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Bentuk Bintang 16 Sudut (Starburst) Merah Elegan -->
+              <polygon points="60,2 73,18 94,11 99,32 119,39 111,59 120,79 100,88 94,109 73,103 60,119 47,103 26,109 20,88 0,79 9,59 1,39 21,32 26,11 47,18" fill="#B83232" stroke="#E9C5C9" stroke-width="2.5" stroke-linejoin="round" />
+              
+              <!-- Teks Promo & Kode Voucher -->
+              <text x="60" y="44" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">DISKON</text>
+              <text x="60" y="69" text-anchor="middle" fill="#FFEAA7" font-family="'Cormorant Garamond', Georgia, serif" font-size="28" font-weight="700">10%</text>
+              <rect x="18" y="77" width="84" height="19" rx="9.5" fill="#FFFFFF" opacity="0.96" />
+              <text x="60" y="90" text-anchor="middle" fill="#8B1E1E" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="800" letter-spacing="0.6">ROSELLE10</text>
+            </svg>
+            <span class="badge-tap-hint">Salin Kode</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SHOP BY CATEGORY (dirender oleh js/home.js)
+         ====================================================================== -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tagline">Eksplorasi Model</span>
+          <h2 class="section-title">Shop by Category</h2>
+          <p class="section-subtitle">
+            Pilih kategori tas favorit Anda untuk langsung menyaring koleksi katalog Rosellé.
+          </p>
+        </div>
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         FEATURED PRODUCTS (dirender oleh js/home.js)
+         ====================================================================== -->
+    <section class="featured" id="featured">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tagline">Pilihan Favorit</span>
+          <h2 class="section-title">Featured Products</h2>
+          <p class="section-subtitle">
+            Kurasi tas pilihan terfavorit minggu ini untuk menyempurnakan penampilan Anda.
+          </p>
+        </div>
+        <div class="products-grid" id="featuredProductsContainer"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         KOLEKSI LAINNYA (cuplikan) + tombol ke katalog lengkap
+         ====================================================================== -->
+    <section class="shop-section" id="moreProducts">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-tagline">Temukan Lebih Banyak</span>
+          <h2 class="section-title">Koleksi Lainnya</h2>
+          <p class="section-subtitle">
+            Sekilas pilihan lain dari katalog kami. Masih banyak model menarik menanti Anda.
+          </p>
+        </div>
+        <div class="products-grid" id="previewProductsContainer"></div>
+
+        <div class="section-cta">
+          <a href="shop.html" class="btn btn-outline">
+            <span id="viewAllCatalogLabel">Lihat Semua Koleksi</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ABOUT ROSELLÉ
+         ====================================================================== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-card">
+          <span class="section-tagline">Cerita Kami</span>
+          <h2 class="about-lead">Elegan, Praktis, dan Selalu Menginspirasi</h2>
+          <p class="about-text">
+            <strong>Rosellé</strong> adalah butik tas online yang menghadirkan ragam pilihan tas wanita penuh gaya, modern, dan fleksibel. Dirancang khusus untuk menemani ritme aktif Anda—mulai dari rutinitas harian, aktivitas kampus dan kuliah, suasana profesional di tempat kerja, hingga perayaan momen-momen istimewa. Kami percaya bahwa setiap wanita berhak mengekspresikan pesona terbaiknya lewat aksesori yang tepat.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer dipasang oleh js/components.js -->
+  <div id="siteFooter" class="layout-slot"></div>
+
+  <!-- Modal produk, keranjang, checkout, pencarian & notifikasi dipasang oleh js/components.js -->
+  <div id="siteOverlays" class="layout-slot"></div>
+
+  <noscript>
+    <p style="padding:2rem;text-align:center;">Situs ini memerlukan JavaScript untuk menampilkan katalog dan keranjang belanja.</p>
+  </noscript>
+
+  <!-- Urutan wajib: data -> komponen -> logika bersama -> halaman -->
+  <script src="js/products.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

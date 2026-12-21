@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Collection | Rosellé – Bags for Every Style</title>
+  <meta name="description" content="Jelajahi koleksi tas Rosellé yang dirancang untuk melengkapi setiap gaya dan kesempatan.">
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+
+  <!-- Header & navigasi dipasang oleh js/components.js -->
+  <div id="siteHeader" class="layout-slot"></div>
+
+  <main id="mainContent">
+    <!-- ======================================================================
+         HEADER KATALOG
+         ====================================================================== -->
+    <section class="catalog-hero">
+      <div class="container text-center">
+        <nav class="catalog-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span id="breadcrumbCurrent" aria-current="page">Our Collection</span>
+        </nav>
+
+        <h1 class="catalog-hero-title">Our Collection</h1>
+        <p class="catalog-hero-desc">
+          Explore our curated collection of bags, designed to complement every style and occasion.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         KONTROL KATALOG & DAFTAR PRODUK
+         ====================================================================== -->
+    <section class="catalog-main" id="shopPageCatalog">
+      <div class="container">
+
+        <!-- Tab kategori (dibuat otomatis oleh js/shop.js) -->
+        <div class="catalog-tabs" id="shopCategoryTabs" role="group" aria-label="Filter kategori tas"></div>
+
+        <!-- Pencarian & pengurutan -->
+        <div class="catalog-toolbar">
+          <div class="catalog-search-wrap">
+            <svg class="catalog-search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="catalogSearchInput"
+              class="catalog-search-input"
+              placeholder="Cari nama, kategori, warna, atau SKU..."
+              aria-label="Cari di katalog: nama, kategori, warna, atau kode SKU"
+              autocomplete="off"
+            >
+            <button type="button" class="catalog-search-clear" id="catalogSearchClear" aria-label="Hapus pencarian">&times;</button>
+          </div>
+
+          <div class="catalog-toolbar-right">
+            <p class="catalog-result-count" id="catalogResultCount" aria-live="polite">Menampilkan koleksi</p>
+
+            <div class="catalog-sort-wrap">
+              <label for="catalogSortSelect" class="catalog-sort-label">Urutkan:</label>
+              <select id="catalogSortSelect" class="catalog-sort-select">
+                <option value="default">Kurasi Rosellé</option>
+                <option value="price-asc">Harga: Terendah ke Tertinggi</option>
+                <option value="price-desc">Harga: Tertinggi ke Terendah</option>
+                <option value="name-asc">Nama Produk: A – Z</option>
+                <option value="name-desc">Nama Produk: Z – A</option>
+              </select>
+            </div>
+
+            <button type="button" class="catalog-reset-link" id="catalogResetBtn" hidden>Reset filter</button>
+          </div>
+        </div>
+
+        <!-- Daftar produk (dirender oleh js/shop.js) -->
+        <div class="catalog-grid" id="catalogProductsGrid"></div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer dipasang oleh js/components.js -->
+  <div id="siteFooter" class="layout-slot"></div>
+
+  <!-- Modal produk, keranjang, checkout, pencarian & notifikasi dipasang oleh js/components.js -->
+  <div id="siteOverlays" class="layout-slot"></div>
+
+  <noscript>
+    <p style="padding:2rem;text-align:center;">Situs ini memerlukan JavaScript untuk menampilkan katalog dan keranjang belanja.</p>
+  </noscript>
+
+  <!-- Urutan wajib: data -> komponen -> logika bersama -> halaman -->
+  <script src="js/products.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
